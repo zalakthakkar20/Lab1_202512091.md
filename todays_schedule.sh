@@ -1,0 +1,2 @@
+grep Thursday timetable.csv
+
